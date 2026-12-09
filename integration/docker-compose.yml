@@ -22,7 +22,7 @@ services:
       retries: 30
 
   synapse:
-    image: matrixdotorg/synapse:v1.163.0@sha256:e98ab72138d90fa8b8876c6421fe78a9fdb181c0d7cc690ad740e5173e0c65e6
+    image: matrixdotorg/synapse:v1.167.0@sha256:f71842bcef5d2b5e233944500f60ac1e11220425dccb125f8e1212ec25e3138a
     entrypoint: ["/config/start.sh"]
     volumes:
       - ./synapse:/config:ro
